@@ -1,0 +1,9 @@
+# Trained models
+*.pkl
+*.joblib
+
+# Model checkpoints
+*.h5
+*.keras
+*.pt
+*.pth
