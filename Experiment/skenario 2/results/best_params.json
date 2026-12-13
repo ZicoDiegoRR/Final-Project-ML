@@ -1,0 +1,209 @@
+{
+  "0.01": {
+    "IsolationForest": {
+      "n_estimators": 200,
+      "max_samples": 512,
+      "max_features": 0.9762712919790844
+    },
+    "LOF": {
+      "n_neighbors": 150,
+      "metric": "manhattan"
+    },
+    "DBSCAN": {
+      "eps": 2.543063167711336,
+      "min_samples": 34
+    },
+    "OneClassSVM": {
+      "nu": 0.010120555516009424,
+      "gamma_mult": 1.7397354592624392
+    },
+    "KMedoids": {
+      "n_clusters": 9,
+      "metric": "manhattan"
+    }
+  },
+  "0.05": {
+    "IsolationForest": {
+      "n_estimators": 300,
+      "max_samples": 128,
+      "max_features": 0.786796454176155
+    },
+    "LOF": {
+      "n_neighbors": 9,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 2.4597159943052382,
+      "min_samples": 42
+    },
+    "OneClassSVM": {
+      "nu": 0.010236213338101588,
+      "gamma_mult": 1.427421104916076
+    },
+    "KMedoids": {
+      "n_clusters": 3,
+      "metric": "manhattan"
+    }
+  },
+  "0.1": {
+    "IsolationForest": {
+      "n_estimators": 450,
+      "max_samples": 128,
+      "max_features": 0.3018516821102862
+    },
+    "LOF": {
+      "n_neighbors": 9,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.4062585539443224,
+      "min_samples": 4
+    },
+    "OneClassSVM": {
+      "nu": 0.012506676492821391,
+      "gamma_mult": 1.9698690460661703
+    },
+    "KMedoids": {
+      "n_clusters": 3,
+      "metric": "manhattan"
+    }
+  },
+  "0.15": {
+    "IsolationForest": {
+      "n_estimators": 150,
+      "max_samples": 128,
+      "max_features": 0.7330593847064383
+    },
+    "LOF": {
+      "n_neighbors": 34,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.4106253697706734,
+      "min_samples": 6
+    },
+    "OneClassSVM": {
+      "nu": 0.010625446970460441,
+      "gamma_mult": 2.0269208603377975
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "manhattan"
+    }
+  },
+  "0.2": {
+    "IsolationForest": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 0.35718763764520994
+    },
+    "LOF": {
+      "n_neighbors": 30,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.3641686685428285,
+      "min_samples": 8
+    },
+    "OneClassSVM": {
+      "nu": 0.010060799273307247,
+      "gamma_mult": 1.5371189639026164
+    },
+    "KMedoids": {
+      "n_clusters": 5,
+      "metric": "manhattan"
+    }
+  },
+  "0.25": {
+    "IsolationForest": {
+      "n_estimators": 350,
+      "max_samples": 128,
+      "max_features": 0.33830692832305387
+    },
+    "LOF": {
+      "n_neighbors": 36,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.401957652528554,
+      "min_samples": 14
+    },
+    "OneClassSVM": {
+      "nu": 0.010320303298624479,
+      "gamma_mult": 2.1741976701326298
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "manhattan"
+    }
+  },
+  "0.3": {
+    "IsolationForest": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 0.5872904640538141
+    },
+    "LOF": {
+      "n_neighbors": 69,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.3662058846145024,
+      "min_samples": 11
+    },
+    "OneClassSVM": {
+      "nu": 0.011776738267106866,
+      "gamma_mult": 1.5125435493384287
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "euclidean"
+    }
+  },
+  "0.35": {
+    "IsolationForest": {
+      "n_estimators": 100,
+      "max_samples": 128,
+      "max_features": 0.5875795089686581
+    },
+    "LOF": {
+      "n_neighbors": 67,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.379174188258301,
+      "min_samples": 12
+    },
+    "OneClassSVM": {
+      "nu": 0.020021414218202763,
+      "gamma_mult": 1.7841802264669984
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "euclidean"
+    }
+  },
+  "0.4": {
+    "IsolationForest": {
+      "n_estimators": 150,
+      "max_samples": 128,
+      "max_features": 0.8885503732767244
+    },
+    "LOF": {
+      "n_neighbors": 65,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.4128016314059704,
+      "min_samples": 19
+    },
+    "OneClassSVM": {
+      "nu": 0.015057866655996628,
+      "gamma_mult": 1.9202987464051893
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "manhattan"
+    }
+  }
+}
