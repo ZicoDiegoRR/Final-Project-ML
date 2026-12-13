@@ -1,0 +1,6 @@
+model,setting
+DBSCAN,default
+K-Medoids,default
+LOF,default
+OC-SVM,tuned
+iForest,default
