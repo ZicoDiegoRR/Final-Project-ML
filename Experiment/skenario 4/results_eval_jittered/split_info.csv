@@ -1,0 +1,2 @@
+split_seed,n_train,n_test,train_anomaly_rate,test_anomaly_rate,flag_rate,n_features,n_dist_dims
+1068165418,116468,29117,0.39669265377614454,0.39670982587491843,0.39669265377614454,116,116

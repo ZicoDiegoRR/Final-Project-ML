@@ -1,0 +1,25 @@
+{
+  "previous_best": {
+    "IsolationForest": {
+      "n_estimators": 150,
+      "max_samples": 128,
+      "max_features": 0.8885503732767244
+    },
+    "LOF": {
+      "n_neighbors": 65,
+      "metric": "euclidean"
+    },
+    "DBSCAN": {
+      "eps": 1.4128016314059704,
+      "min_samples": 19
+    },
+    "OneClassSVM": {
+      "nu": 0.015057866655996628,
+      "gamma_mult": 1.9202987464051893
+    },
+    "KMedoids": {
+      "n_clusters": 2,
+      "metric": "manhattan"
+    }
+  }
+}
